@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /account.html
+Sitemap: https://kim-flora.github.io/sitemap.xml
