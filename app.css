@@ -32,4 +32,4 @@
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-.hero{background:#54463a}.hero img{max-height:none;width:100%;height:auto;object-fit:cover}
+.hero img{max-height:none;width:100%;height:auto}
